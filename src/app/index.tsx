@@ -1,13 +1,14 @@
+import { useRouter } from 'expo-router'
 import React from 'react'
 import {
-  SafeAreaView,
-  ScrollView,
-  View,
-  Text,
   Image,
   Pressable,
+  SafeAreaView,
+  ScrollView,
   StyleSheet,
+  Text,
   useWindowDimensions,
+  View,
 } from 'react-native'
 import pt from '../locales/pt.json'
 
@@ -31,6 +32,7 @@ function useRWD() {
 export default function Index() {
   const r = useRWD()
   const s = styles(r)
+  const router = useRouter()
 
   return (
     <SafeAreaView style={s.safe}>
@@ -50,15 +52,30 @@ export default function Index() {
           </Text>
 
           <View style={s.btnWrap}>
-            <Pressable style={s.btnPrimary} onPress={() => {}}>
+            <Pressable 
+              style={s.btnPrimary} 
+              onPress={() => router.push('mode-selection' as any)}
+              accessibilityLabel="Modo Acessibilidade"
+              accessibilityRole="button"
+            >
               <Text style={s.btnPrimaryText}>MODO ACESSIBILIDADE</Text>
             </Pressable>
 
-            <Pressable style={s.btnPrimary} onPress={() => {}}>
+            <Pressable 
+              style={s.btnPrimary} 
+              onPress={() => router.push('mode-selection' as any)}
+              accessibilityLabel="Começar"
+              accessibilityRole="button"
+            >
               <Text style={s.btnPrimaryText}>COMEÇAR</Text>
             </Pressable>
 
-            <Pressable style={s.btnGhost} onPress={() => {}}>
+            <Pressable 
+              style={s.btnGhost} 
+              onPress={() => { /* TODO: Admin login */ }}
+              accessibilityLabel="Sou Administrador"
+              accessibilityRole="button"
+            >
               <Text style={s.btnGhostText}>SOU ADMINISTRADOR</Text>
             </Pressable>
           </View>
@@ -83,7 +100,7 @@ const styles = (r: ReturnType<typeof useRWD>) =>
     },
     container: {
       width: '100%',
-      maxWidth: 720, 
+      maxWidth: 720,
       alignItems: 'center',
     },
     image: {
@@ -121,7 +138,7 @@ const styles = (r: ReturnType<typeof useRWD>) =>
     btnWrap: {
       width: '100%',
       alignItems: 'center',
-      gap: r.vscale(12), 
+      gap: r.vscale(12),
     },
 
     btnPrimary: {

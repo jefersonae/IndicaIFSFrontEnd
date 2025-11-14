@@ -1,3 +1,71 @@
 {
-  "mapIntro": "Olá! Sou um mapa interativo em realidade aumentada, feito especialmente para te ajudar a encontrar lugares dentro do campus com facilidade, acessibilidade e segurança.\n \n Escolha seu campus, ative os recursos que preferir (como audiodescrição, Libras ou rotas adaptadas) e deixe que eu te mostre o caminho: com setas na tela, orientações por voz e um assistente inteligente sempre pronto para responder suas dúvidas."
+  "mapIntro": "Olá! Sou um mapa interativo em realidade aumentada, feito especialmente para te ajudar a encontrar lugares dentro do campus com facilidade, acessibilidade e segurança.\n \n Escolha seu campus, ative os recursos que preferir (como audiodescrição, Libras ou rotas adaptadas) e deixe que eu te mostre o caminho: com setas na tela, orientações por voz e um assistente inteligente sempre pronto para responder suas dúvidas.",
+  "continue": "CONTINUAR",
+  "back": "VOLTAR",
+  "modeSelection": {
+    "title": "Escolha seu Modo de Navegação",
+    "subtitle": "Selecione a melhor forma de explorar o campus",
+    "normalMode": "Modo Normal",
+    "normalModeDesc": "Interface padrão com todos os recursos do mapa interativo e realidade aumentada.",
+    "accessibilityMode": "Modo Alta Acessibilidade",
+    "accessibilityModeDesc": "Interface otimizada com alto contraste, textos maiores, compatibilidade com leitores de tela e VLibras.",
+    "features": {
+      "title": "Recursos Disponíveis:",
+      "list": [
+        "Navegação com Realidade Aumentada",
+        "Pesquisa por Voz",
+        "Rotas Adaptadas (rampas e banheiros acessíveis)",
+        "Informações de Eventos no Campus",
+        "Acesso sem necessidade de login",
+        "Compatível com dispositivos de baixo desempenho"
+      ]
+    }
+  },
+  "tabs": {
+    "map": "Mapa",
+    "search": "Buscar",
+    "events": "Eventos",
+    "info": "Informações"
+  },
+  "map": {
+    "title": "Mapa do Campus",
+    "selectCampus": "Selecione o Campus",
+    "myLocation": "Minha Localização",
+    "arMode": "Modo Realidade Aumentada",
+    "accessibleRoutes": "Rotas Acessíveis",
+    "searching": "Buscando sua localização..."
+  },
+  "search": {
+    "title": "Buscar Local",
+    "placeholder": "Digite o nome do local ou bloco...",
+    "voiceSearch": "Busca por Voz",
+    "recentSearches": "Buscas Recentes",
+    "popularPlaces": "Locais Populares",
+    "categories": {
+      "title": "Categorias",
+      "classrooms": "Salas de Aula",
+      "labs": "Laboratórios",
+      "bathrooms": "Banheiros",
+      "accessible": "Locais Acessíveis",
+      "food": "Alimentação",
+      "administration": "Administração"
+    }
+  },
+  "events": {
+    "title": "Eventos no Campus",
+    "today": "Hoje",
+    "upcoming": "Próximos",
+    "noEvents": "Nenhum evento disponível no momento",
+    "viewLocation": "Ver Localização",
+    "addToCalendar": "Adicionar ao Calendário"
+  },
+  "info": {
+    "title": "Informações Institucionais",
+    "about": "Sobre o IFS",
+    "campuses": "Campi",
+    "courses": "Cursos",
+    "contact": "Contato",
+    "accessibility": "Recursos de Acessibilidade",
+    "help": "Ajuda e Suporte"
+  }
 }
